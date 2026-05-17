@@ -1,0 +1,38 @@
+﻿namespace PetSystem
+{
+    public abstract class Pet
+    {
+        #region var
+        private string name;
+        private int age;
+        protected string species;
+        #endregion
+
+        #region C'tor
+        public Pet(string name, int age, string species)
+        {
+            this.name = name;
+            this.age = age;
+            this.species = species;
+        }
+        #endregion
+
+        #region functions
+        public string GetName()
+        {
+            return name;
+        }
+        public int GetAge()
+        {
+            return age;
+        }
+        public string GetSpecies()
+        {
+            return species;
+        }
+        public abstract string MakeSound();
+
+        public abstract string Eat();
+        #endregion
+    }
+}
