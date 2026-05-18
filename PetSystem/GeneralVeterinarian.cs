@@ -1,7 +1,8 @@
 ﻿namespace PetSystem
 {
-    public class GeneralVeterinarian : IVeterinarian 
-    {
+    public class GeneralVeterinarian : IVeterinarian
+    {// A standard vet that implements IVeterinarian. Its examination method outputs a basic,
+     // routine checkup message for whatever pet is brought in.
         private string name;
 
         public GeneralVeterinarian(string name)

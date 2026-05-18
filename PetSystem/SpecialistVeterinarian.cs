@@ -1,7 +1,8 @@
 ﻿namespace PetSystem
 {
     public class SpecialistVeterinarian :IVeterinarian
-    {
+    { // An advanced vet that also implements IVeterinarian but adds a specific specialty field (like Cardiology).
+      // Its examination method reflects a highly targeted, specialized medical checkup.
         private string name;
         private string specialty;
 

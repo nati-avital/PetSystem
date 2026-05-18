@@ -1,5 +1,6 @@
 ﻿namespace PetSystem
-{
+{  //Extends the Pet base class specifically for cats. It introduces a unique color property and implements
+   //the abstract methods to return cat-specific sounds ("meow") and diet preferences.
     public class Cat : Pet
     {
         private string color;

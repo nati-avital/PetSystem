@@ -1,5 +1,6 @@
 ﻿namespace PetSystem
-{
+{//The core blueprint for all animals in the clinic. It manages shared data like name, age, and species, while enforcing strict rules by forcing all derived
+ //animal classes to implement their own MakeSound() and Eat() methods.
     public abstract class Pet
     {
         #region var

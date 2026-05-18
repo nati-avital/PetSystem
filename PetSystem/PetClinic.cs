@@ -1,7 +1,8 @@
 ﻿using PetSystem;
 
 public class PetClinic
-{
+{ //The entry point of the application. It sets up mock data using polymorphic lists of pets and vets, then runs nested loops to dynamically simulate every vet examining every pet,
+  //proving the system's logic works smoothly.
     public static void Main(string[] args)
     {
         List<Pet> pets = new List<Pet>
@@ -19,8 +20,7 @@ public class PetClinic
 
         foreach (Pet pet in pets)
         {
-            Console.WriteLine("\n");
-            Console.WriteLine("Patient Info:");
+            Console.WriteLine("\nPatient Info:");
             Console.WriteLine($"Name: {pet.GetName()}, Age: {pet.GetAge()}, Species: {pet.GetSpecies()}");
             Console.WriteLine($"Sound: {pet.MakeSound()}");
             Console.WriteLine($"Diet: {pet.Eat()} \n");

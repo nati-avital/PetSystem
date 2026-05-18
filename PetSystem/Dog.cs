@@ -1,5 +1,6 @@
 ﻿namespace PetSystem
-{
+{ //Extends the Pet base class specifically for dogs.
+  //It adds a breed property and handles the dog-specific implementations for barking and dog food.
     public class Dog : Pet
     {
         private string breed;
