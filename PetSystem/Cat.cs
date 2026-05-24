@@ -19,6 +19,7 @@
         {
             return "Cat's food";
         }
+        public string GetColor() => color;
         #endregion
 
     }

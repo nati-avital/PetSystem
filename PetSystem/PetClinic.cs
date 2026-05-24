@@ -5,29 +5,39 @@ public class PetClinic
   //proving the system's logic works smoothly.
     public static void Main(string[] args)
     {
+        Console.WriteLine("Welcome to the Pet Clinic \n");
+
         List<Pet> pets = new List<Pet>
         {
             new Dog("Papi", 3, "Amstaff"),
-            new Cat("Mami", 5, "Black")
+            new Cat("Mami", 5, "Black"),
+            new Cat("Kety", 1, "blue")
         };
 
         List<IVeterinarian> clinicVets = new List<IVeterinarian>
         {
             new GeneralVeterinarian("Dan"),
-            new SpecialistVeterinarian("Sarah", "Cardiology")
+            new SpecialistVeterinarian("Sarah", "Cardiology"),
+            new SpecialistVeterinarian("Yael", "Dermatologist")
         };
-        Console.WriteLine("Welcome to the Pet Clinic \n");
 
         foreach (Pet pet in pets)
         {
             Console.WriteLine("\nPatient Info:");
-            Console.WriteLine($"Name: {pet.GetName()}, Age: {pet.GetAge()}, Species: {pet.GetSpecies()}");
+            Console.Write($"Name: {pet.GetName()}, Age: {pet.GetAge()}, Species: {pet.GetSpecies()}");
+            if (pet is Dog dog)
+                Console.WriteLine($", Breed: {dog.GetBreed()}");
+            else if (pet is Cat cat)
+                Console.WriteLine($", Color: {cat.GetColor()}");
+            else
+                Console.WriteLine();
             Console.WriteLine($"Sound: {pet.MakeSound()}");
             Console.WriteLine($"Diet: {pet.Eat()} \n");
             Console.WriteLine("Examinations:");
 
             foreach (IVeterinarian vet in clinicVets)
-                Console.WriteLine(vet.ExaminePet(pet));
+            Console.WriteLine(vet.ExaminePet(pet));
+            Console.WriteLine("\n");
         }
     }
 }

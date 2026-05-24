@@ -14,11 +14,11 @@
         {
             return "Dogs bark";
         }
-
         public override string Eat()
         {
             return "Dog's food";
         }
+        public string GetBreed() => breed;
         #endregion
     }
 }
